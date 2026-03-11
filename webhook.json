@@ -1,0 +1,5 @@
+{
+  "phone": "{{customer.phone}}",
+  "text": "{{trigger.message | escape}}",
+  "customer_id": "{{customer.id}}"
+}

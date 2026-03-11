@@ -1,0 +1,13 @@
+POST https://api.laaffic.com/v3/sendSms
+Content-Type: application/json;charset=UTF-8
+Api-Key: <api_key>
+Timestamp: <timestamp>
+Sign: <md5>
+
+{
+  "appId": "<appId>",
+  "numbers": "<phone>",
+  "content": "<text>",
+  "senderId": "<senderId>",
+  "orderId": "<customer_id>"
+}
